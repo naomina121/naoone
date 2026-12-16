@@ -1,13 +1,23 @@
 export const siteUpdates = [
         {
+    date: '2026-12-16',
+    slug: 'site-2026-12-16',
+    title: 'ポッドキャストの紹介ページとブログを追加しました。',
+    content: 'ブログ更新は本サイトをメインにこれから活動する予定です。',
+    link:'https://naomina121.com/contents_blog',
+    category: 'Technical'
+  },
+
+
+        {
     date: '2026-11-12',
     slug: 'site-2026-11-12',
     title: 'メニューの一部削除いたしました',
     content: 'コミュニティ機能を削除し、ブログのリンクはリンク集と重なってたため削除しています。',
     link:'https://naomina121.com/contents_delete',
     category: 'Technical'
-  },  
-  
+  },
+
   {
     date: '2026-11-12',
     slug: 'privacy-policy-2026-11-12',
@@ -23,8 +33,8 @@ export const siteUpdates = [
     content: 'コミュニティ運営に関しても受付を休止いたします',
     link:'https://naomina121.com/pause',
     category: 'Technical'
-  },  
-  
+  },
+
   {
     date: '2026-09-14',
     slug: 'privacy-policy-2026-09-14',
