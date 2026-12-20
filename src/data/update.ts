@@ -1,5 +1,14 @@
+
 export const siteUpdates = [
-        {
+  {
+    date: '2026-12-20',
+    slug: 'privacy-policy-2026-12-20',
+    title: 'プライバシーポリシーの改定をいたしました',
+    content: 'プライバシーポリシーの改定をいたしました',
+    link:'https://naomina121.com/privacy4',
+    category: 'Policy'
+  },
+  {
     date: '2026-12-16',
     slug: 'site-2026-12-16',
     title: 'ポッドキャストの紹介ページとブログを追加しました。',
