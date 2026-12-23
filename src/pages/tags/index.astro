@@ -1,24 +1,46 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-const allPosts = Object.values(import.meta.glob('../*/*.md', { eager: true }));
-const tags = [...new Set(allPosts.map((post: any) => post.frontmatter.tags).flat())];
+type Post = {
+  url: string;
+  frontmatter: {
+    pageTitle: string;
+    pubDate: string;
+    modDate?: string | null;
+    tags: string[];
+  };
+};
+
+const allPosts = Object.values(import.meta.glob<Post>(
+  ['../*/*.mdx', '!../secret/*.mdx', '!../materials/*.mdx'],
+  { eager: true }
+));
+const tags = [...new Set(allPosts.flatMap((post) => post.frontmatter.tags))];
+allPosts.sort((a, b) =>
+  new Date(b.frontmatter.modDate ?? b.frontmatter.pubDate).getTime() -
+  new Date(a.frontmatter.modDate ?? a.frontmatter.pubDate).getTime()
+);
 const pageTitle = "タグ一覧";
-const description = "NAOMINA121のタグ一覧ページです。";
+const description = "NAOMINA121のタグと記事の一覧ページです。";
 ---
 <PageLayout pageTitle={pageTitle} description={description}>
-    <p>タグ一覧のページです。</p>
+    <p>タグと記事の一覧ページです。</p>
 
-<h2>利用可能なタグ</h2>
+<h2>タグ一覧</h2>
 
-  <ul class="tags">
+  <ul class="tags list">
     {tags.map((tag) => (
-      <li class="tag"><a href={`/tags/${tag}`}>{tag}</a></li>
+      <li class="tag"><a href={`/tags/${encodeURIComponent(tag)}`}>{tag}</a></li>
+    ))}
+  </ul>
+
+  <h2>記事一覧</h2>
+  <p>記事は、{allPosts.length}件あります。</p>
+  <ul class="menu-list list">
+    {allPosts.map((post) => (
+      <li><a href={post.url}>{post.frontmatter.pageTitle.trim()}</a></li>
     ))}
   </ul>
   <style>
-
-  .tags {
-  }
 
   .tag {
     margin: 4px;

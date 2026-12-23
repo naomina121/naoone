@@ -2,31 +2,67 @@
 import PageLayout from '../layouts/PageLayout.astro';
 const pageTitle = "ナオの音声ブログ";
 const pubDate = "2025-12-01";
-const modDate = "2026-12-20";
+const modDate = "2026-12-23";
 const image = {
     url: '/images/podcast_image2.jpg',
     alt: 'ポッドキャストのイメージ画像',
 };
 const description = "ナオの音声ブログ（ポッドキャスト）ページです。チャプター付きの文字起こしも提供しています。";
+const allPosts = Object.values(
+  import.meta.glob('./podcast/*.mdx', { eager: true })
+);
+
+const postsByTag = new Map<string, any[]>();
+
+for (const post of allPosts as any[]) {
+  const tags = post.frontmatter.tags as string[] | undefined;
+
+  tags?.forEach((tag) => {
+    if (!postsByTag.has(tag)) {
+      postsByTag.set(tag, []);
+    }
+
+    postsByTag.get(tag)?.push(post);
+  });
+}
+
+// 更新日があれば更新日、なければ公開日で新しい順にする
+for (const posts of postsByTag.values()) {
+  posts.sort((a, b) => {
+    const dateA = a.frontmatter.modDate ?? a.frontmatter.pubDate;
+    const dateB = b.frontmatter.modDate ?? b.frontmatter.pubDate;
+
+    return new Date(dateB).getTime() - new Date(dateA).getTime();
+  });
+}
 ---
 
 <PageLayout pageTitle={pageTitle} pubDate={pubDate} modDate={modDate} image={image} description={description}>
 <h2>概要</h2>
 <p>日々の記録にポッドキャストを活用しています。</p>
-
-<h3>DIDについて</h3>
-タグ：<a href="/tags/DID" class="link">DID</a>
-<ol class="menu-list">
-<li><a href="/podcast/ep1">解離性同一性障害（OSDD-1ｂ）について</a></li>
-<li><a href="/podcast/ep2">基本人格のナオと交代人格のoneの違いとは</a></li>
-</ol>
-
-<h3>雑記</h3>
-タグ：<a href="/tags/雑記" class="link">雑記</a>
-<ol class="menu-list">
-<li><a href="/podcast/ep3">ポッドキャストで最初から自己紹介を諦めている俺達（byone)</a></li>
-</ol>
-
-
-
+  {[...postsByTag.entries()].map(([tag, posts]) => (
+    <section>
+      <h3>{tag}</h3>
+      <span>
+        タグ：
+        <a href={`/tags/${encodeURIComponent(tag)}`} class="link">
+          {tag}
+        </a>
+      </span>
+      <ol class="menu-list">
+        {posts.slice(0, 5).map((post) => (
+          <li>
+            <a href={post.url}>
+              {post.frontmatter.pageTitle?.trim()}
+            </a>
+          </li>
+        ))}
+        {posts.length >= 5 && (
+  <a href={`/tags/${encodeURIComponent(tag)}`} class=" no-underline">
+    <span class="right gold">他の{posts.length - 5}件も含めた一覧を見る</span>
+  </a>
+)}
+    </ol>
+    </section>
+  ))}
 </PageLayout>

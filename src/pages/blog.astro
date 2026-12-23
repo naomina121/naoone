@@ -1,34 +1,85 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
+
 const pageTitle = "ナオのブログ";
 const pubDate = "2025-12-01";
-const modDate = "2026-01-12";
+const modDate = "202612-23";
 const image = {
-    url: '/images/blog.jpg',
-    alt: 'ブログのイメージ画像',
+  url: '/images/blog.jpg',
+  alt: 'ブログのイメージ画像',
 };
-const description = "こちらは、ナオの考えをまとめた専用ブログです。思い浮かんだことを自由に書いていきます。";
+const description =
+  "こちらは、ナオの考えをまとめた専用ブログです。思い浮かんだことを自由に書いていきます。";
+
+const allPosts = Object.values(
+  import.meta.glob('./blog/*.mdx', { eager: true })
+);
+
+const postsByTag = new Map<string, any[]>();
+
+for (const post of allPosts as any[]) {
+  const tags = post.frontmatter.tags as string[] | undefined;
+
+  tags?.forEach((tag) => {
+    if (!postsByTag.has(tag)) {
+      postsByTag.set(tag, []);
+    }
+
+    postsByTag.get(tag)?.push(post);
+  });
+}
+
+// 更新日があれば更新日、なければ公開日で新しい順にする
+for (const posts of postsByTag.values()) {
+  posts.sort((a, b) => {
+    const dateA = a.frontmatter.modDate ?? a.frontmatter.pubDate;
+    const dateB = b.frontmatter.modDate ?? b.frontmatter.pubDate;
+
+    return new Date(dateB).getTime() - new Date(dateA).getTime();
+  });
+}
 ---
 
-<PageLayout pageTitle={pageTitle} pubDate={pubDate} modDate={modDate} image={image} description={description}>
-<h2>概要</h2>
-<p>こちらは、私の病状経過記録や、<br>
-思い浮かんだことを自由に書いていくためのブログです。。</p>
-<h2>記事</h2>
-<h3>心理学</h3>
-<span>タグ：<a href="/tags/心理学" class="link">心理学</a></span>
-<ul class="menu-list">
-<li><a href="/blog/psychology-ep1">自信満々で言われたことを正しいと思ってしまうあの現象</a></li>
-</ul>
-<h3>人間関係</h3>
-<span>タグ：<a href="/tags/人間関係" class="link">人間関係</a></span>
-<ul class="menu-list">
-<li><a href="/blog/human-ep1">キミに代わる人はどこにもいない</a></li>
-<li><a href="/blog/human-ep2">「完璧な人間なんていない」10年前の彼女の言葉が私の信条となった話</a></li>
-</ul>
-<h3>その他</h3>
-<span>タグ：<a href="/tags/その他" class="link">その他</a></span>
-<ul class="menu-list">
-<li><a href="/blog/etc-ep1">なんと、この度、当サイトの名刺を作ってくださった方がいました。</a></li>
-</ul>
+<PageLayout
+  pageTitle={pageTitle}
+  pubDate={pubDate}
+  modDate={modDate}
+  image={image}
+  description={description}
+>
+  <h2>概要</h2>
+  <p>
+    こちらは、私の病状経過記録や、<br />
+    思い浮かんだことを自由に書いていくためのブログです。
+  </p>
+
+  <h2>記事</h2>
+
+  <p>タグ別に新着５件の記事を表示しています。記事一覧は、<a href="/tags" class="link">タグ一覧ページ</a>からご覧ください。</p>
+
+  {[...postsByTag.entries()].map(([tag, posts]) => (
+    <section>
+      <h3>{tag}</h3>
+      <span>
+        タグ：
+        <a href={`/tags/${encodeURIComponent(tag)}`} class="link">
+          {tag}
+        </a>
+      </span>
+      <ul class="list menu-list">
+        {posts.slice(0, 5).map((post) => (
+          <li>
+            <a href={post.url}>
+              {post.frontmatter.pageTitle?.trim()}
+            </a>
+          </li>
+        ))}
+        {posts.length >= 5 && (
+  <a href={`/tags/${encodeURIComponent(tag)}`} class=" no-underline">
+    <span class="right gold">他の{posts.length - 5}件も含めた一覧を見る</span>
+  </a>
+)}
+      </ul>
+    </section>
+  ))}
 </PageLayout>
