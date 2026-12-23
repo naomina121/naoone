@@ -1,5 +1,13 @@
 
 export const siteUpdates = [
+    {
+    date: '2026-12-23',
+    slug: 'self-ceare-ep1',
+    title: '新記事「トラウマ治療に向けて、ポリヴェーガル理論を活用していかに安心安全に生きて、自己効力を高められるのか考察する」を公開しました',
+    content: 'トラウマ治療について交代人格視点で考察しました。',
+    link:'https://naomina121.com/self-ceare-ep1',
+    category: 'Article'
+  },
   {
     date: '2026-12-20',
     slug: 'privacy-policy-2026-12-20',
