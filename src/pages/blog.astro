@@ -9,7 +9,7 @@ const image = {
   alt: 'ブログのイメージ画像',
 };
 const description =
-  "こちらは、ナオの考えをまとめた専用ブログです。思い浮かんだことを自由に書いていきます。";
+  "こちらは、ナオとoneの考えをまとめた専用ブログです。思い浮かんだことを自由に書いていきます。";
 
 const allPosts = Object.values(
   import.meta.glob('./blog/*.mdx', { eager: true })
@@ -49,7 +49,7 @@ for (const posts of postsByTag.values()) {
 >
   <h2>概要</h2>
   <p>
-    こちらは、私の病状経過記録や、<br />
+    こちらは、私やoneの思考記録や、<br />
     思い浮かんだことを自由に書いていくためのブログです。
   </p>
 
