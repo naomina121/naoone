@@ -1,11 +1,19 @@
 
 export const siteUpdates = [
     {
+    date: '2026-12-24',
+    slug: 'self-cere-2',
+    title: '新記事「虐待被害を受けても、人に対してやさしくありたいと思う君へ」を公開しました',
+    content: '虐待被害についての苦悩を語りました。',
+    link:'https://naomina121.com/blog/self-care-ep2',
+    category: 'Article'
+  },
+    {
     date: '2026-12-23',
-    slug: 'self-ceare-ep1',
+    slug: 'self-cere-1',
     title: '新記事「トラウマ治療に向けて、ポリヴェーガル理論を活用していかに安心安全に生きて、自己効力を高められるのか考察する」を公開しました',
     content: 'トラウマ治療について交代人格視点で考察しました。',
-    link:'https://naomina121.com/self-care-ep1',
+    link:'https://naomina121.com/blog/self-care-ep1',
     category: 'Article'
   },
   {
@@ -13,7 +21,7 @@ export const siteUpdates = [
     slug: 'privacy-policy-2026-12-20',
     title: 'プライバシーポリシーの改定をいたしました',
     content: 'プライバシーポリシーの改定をいたしました',
-    link:'https://naomina121.com/privacy4',
+    link:'https://naomina121.com/privacy',
     category: 'Policy'
   },
   {
