@@ -2,6 +2,14 @@
 export const siteUpdates = [
     {
     date: '2026-12-24',
+    slug: 'podcast-2026-12-24',
+    title: '新ポッドキャスト「虐待されてきた私だから子育てについてを語る（反出生支持者ではありません）」を公開しました',
+    content: '命を守る尊さについて語っています',
+    link:'https://naomina121.com/podcast/ep8',
+    category: 'Article'
+  },
+    {
+    date: '2026-12-24',
     slug: 'self-cere-2',
     title: '新記事「虐待被害を受けても、人に対してやさしくありたいと思う君へ」を公開しました',
     content: '虐待被害についての苦悩を語りました。',
