@@ -323,19 +323,12 @@ const breadcrumbItems = isHome
       { name: '当サイトについて', item: siteUrl + '/about/' },
       { name: postTitle, item: canonicalURL.toString() }
 ]
-:getIsUrl("/info-literacy/")?[
-      { name: 'ホーム', item: siteUrl + '/' },
-      { name: '情報リテラシー', item: siteUrl + '/info-literacy/' }
-]
-  :getIsUrl("/mental-health/")?[
-      { name: 'ホーム', item: siteUrl + '/' },
-      { name: 'メンタルヘルス', item: siteUrl + '/mental-health/' },
-]:getIsUrl("/blog/")?[
+  : getIsUrl("/blog/")?[
       { name: 'ホーム', item: siteUrl + '/' },
       { name: 'ブログ', item: siteUrl + '/blog/' }
 ]:getIsUrl("/podcast/")?[
       { name: 'ホーム', item: siteUrl + '/' },
-      { name: '音声ブログ', item: siteUrl + '/podcast/' }
+      { name: 'ポッドキャスト', item: siteUrl + '/podcast/' }
 ]
 :getIsUrl("/tags/")
 ?[
@@ -365,17 +358,9 @@ getIsUrlStartsWith("/one/") ? [
       { name: 'ホーム', item: siteUrl + '/' },
       { name: 'プロフィール', item: canonicalURL.toString() },
       { name: postTitle, item: canonicalURL.toString() }
-    ] : getIsUrlStartsWith("/mental-health/") ? [
-      { name: 'ホーム', item: siteUrl + '/' },
-      { name: 'メンタルヘルス', item: siteUrl + '/mental-health/' },
-      { name: postTitle, item: canonicalURL.toString() }
-    ] : getIsUrlStartsWith("/info-literacy/") ? [
-      { name: 'ホーム', item: siteUrl + '/' },
-      { name: '情報リテラシー', item: siteUrl + '/info-literacy/' },
-      { name: postTitle, item: canonicalURL.toString() }
     ] : getIsUrlStartsWith("/podcast/") ? [
       { name: 'ホーム', item: siteUrl + '/' },
-      { name: '音声ブログ', item: siteUrl + '/podcast/' },
+      { name: 'ポッドキャスト', item: siteUrl + '/podcast/' },
       { name: postTitle, item: canonicalURL.toString() }
     ] : getIsUrlStartsWith("/materials/") ? [
       { name: 'ホーム', item: siteUrl + '/' },
