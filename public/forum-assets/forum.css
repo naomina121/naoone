@@ -1,0 +1,229 @@
+/* フォーラム用CSS（NAOMINA121 のデザインに合わせたもの）
+   すべて #article-body #forum の中だけに効きます。既存ページには影響しません。 */
+#article-body:has(#forum){min-width:0}
+#article-body #forum{
+--bg:#1e1e1e;--box:#292929;--deep:#181818;--line:#3c3c3c;--ink:#d8d8d8;--sub:#a3a3a3;
+--gold:#bca54f;--olive:#817718;--btn:#6d6026;--link:#67abd3;--navy:#193c4d;--red:#7a2f2f;--err:#f0a3a0;
+--in:inset 0 0 4px 5px #212121;--shadow:0 8px 30px #000a;
+color:var(--ink);font-size:16px;line-height:1.8;color-scheme:dark;
+
+/* 既存の #article-body の指定をいったん戻す */
+& *{min-width:0}
+& a{color:var(--link);line-height:inherit;text-decoration:none}
+& a:hover{text-decoration:underline}
+& p{font-size:inherit;line-height:inherit;margin:0}
+& ul,& ol,& li{margin:0;padding:0;list-style:none;line-height:inherit}
+& section{margin:0;padding:0}
+& h1,& h2,& h3{margin:0;padding:0;border:0;font-weight:700;line-height:1.5}
+& h1{font-size:clamp(24px,3.4vw,32px);margin-bottom:8px;text-wrap:balance;word-break:auto-phrase}
+& button{cursor:pointer}
+& [hidden]{display:none!important}
+& :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* 共通パーツ */
+& .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid #575757;border-radius:5px;background:var(--box);color:var(--ink);font-weight:600;white-space:nowrap}
+& .btn:hover{background:#363636;text-decoration:none}
+& .btn.p{background:var(--btn);border-color:var(--btn);color:#fff;box-shadow:inset 0 3px 10px #0006}
+& .btn.p:hover{background:#7d6e2c}
+& .ic{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+& .ib{width:44px;height:44px;display:inline-grid;place-items:center;border-radius:4px;color:var(--sub);position:relative}
+& .ib:hover{background:var(--box);color:var(--gold)}
+& .av{display:inline-grid;place-items:center;flex:none;width:var(--s,32px);height:var(--s,32px);border-radius:50%;color:#fff;font-weight:700;font-size:calc(var(--s,32px)*.44);line-height:1}
+& .in{width:100%;min-height:44px;padding:8px 12px;background:#1a1a1a;border:1px solid #6b6b6b;border-radius:4px;box-shadow:inset 0 3px 10px #0003;color:var(--ink);font-size:16px}
+& .in::placeholder{color:#949494}
+& select option{background:#1a1a1a}
+& .sq{width:11px;height:11px;flex:none;display:inline-block}
+
+/* 見出しと操作 */
+& .fhead{position:relative;display:flex;align-items:center;gap:4px;padding-bottom:16px;margin-bottom:24px;border-bottom:1px solid var(--line)}
+& .ftitle{margin-right:auto;font-size:clamp(24px,3.6vw,36px);font-weight:700;line-height:1.5;color:var(--ink)}
+& .ftitle:hover{text-decoration:none}
+& #acct{display:flex;align-items:center;gap:6px}
+& #bellB b{position:absolute;top:3px;right:1px;min-width:19px;height:19px;border-radius:10px;background:var(--red);color:#fff;font-size:13px;line-height:19px;text-align:center}
+& .pop{position:absolute;z-index:30;right:0;top:56px;width:min(400px,100%);max-height:70vh;overflow:auto;background:#232323;border:1px solid #575757;border-radius:3px;box-shadow:var(--shadow);padding:8px}
+& .pop>a,& .pop>button{display:flex;gap:12px;align-items:center;width:100%;min-height:44px;padding:8px 10px;color:var(--ink);text-align:left;line-height:1.5}
+& .pop>a:hover,& .pop>button:hover{background:#333;text-decoration:none}
+& .pop small{display:block;color:var(--sub);font-size:13px}
+& .pop p{margin:8px 10px;color:var(--sub)}
+& .pop .un{background:var(--navy)}
+& .pop .un small{color:#c9d3d8}
+
+/* 一覧 */
+& .hero{background:var(--box);border:3px solid var(--olive);box-shadow:var(--in);padding:22px 26px;margin-bottom:20px}
+& .hero h1{color:var(--gold)}
+& .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+& .tabs{display:flex;gap:2px;margin-right:auto;overflow-x:auto}
+& .tabs a{flex:none;padding:8px 12px;color:var(--sub);border-bottom:2px solid transparent}
+& .tabs a:hover{color:var(--ink);text-decoration:none}
+& .tabs a.on{color:var(--gold);border-color:var(--gold);font-weight:700}
+& .tl{width:100%;border-collapse:collapse;font-size:16px;display:table;margin:0}
+& .tl th{background:var(--navy);color:#f9f9f9;font-size:14px;font-weight:600;text-align:left;padding:8px 10px;border:0}
+& .tl td{background:none;padding:14px 10px;border:0;border-bottom:1px solid var(--line);vertical-align:middle}
+& .tl tr:hover td{background:#252525}
+& .tl .n{text-align:center;width:66px;color:var(--sub);font-size:15px;white-space:nowrap}
+& .tl th.n{color:#f9f9f9;font-size:14px}
+& .tl .f{width:124px;white-space:nowrap}
+& .tl .f .av{margin-right:-6px;box-shadow:0 0 0 2px var(--bg)}
+& .ti{font-size:17px;font-weight:700;color:#f2f2f2;line-height:1.6}
+& .ti.read{font-weight:400;color:#bcbcbc}
+& .ti:hover{color:var(--gold)}
+& .ti .ic{display:inline-block;width:16px;height:16px;vertical-align:-2px;margin-right:4px;color:var(--gold)}
+& .new{display:inline-block;background:var(--red);color:#fff;border-radius:10px;font-size:13px;line-height:20px;padding:0 8px;margin-left:6px}
+& .meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:14px;margin-top:4px;color:var(--sub)}
+& .meta a:not(.cat){background:#774c97;color:#fff;font-size:13px;line-height:1.6;padding:0 8px}
+& .meta a:not(.cat):hover{opacity:.8;text-decoration:none}
+& .cat{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+& .ex{color:var(--sub);font-size:15px;line-height:1.7}
+& .mob{display:none}
+& .empty{padding:56px 16px;text-align:center;color:var(--sub)}
+& .empty .btn{margin-top:14px}
+& .cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+& .cats section{background:var(--box);border:3px solid var(--olive);box-shadow:var(--in);padding:18px 20px}
+& .cats h2{font-size:21px}
+& .cats h2 a{color:var(--gold);display:flex;align-items:center;gap:10px}
+& .cats p{color:var(--sub);margin-bottom:8px}
+& .cats li{list-style:disc;margin:4px 0 4px 20px}
+& .cats li a{color:var(--ink)}
+& .sec{font-size:20px;margin:28px 0 10px}
+
+/* スレッド */
+& .topic{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:24px}
+& .post{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;padding:22px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+& .who{display:flex;flex-wrap:wrap;gap:0 8px;align-items:baseline}
+& .who a{font-weight:700;color:var(--gold)}
+& .who time{margin-left:auto;color:var(--sub);font-size:14px}
+& .role{font-size:13px;line-height:1.6;background:var(--red);color:#fff;padding:0 8px}
+& .to{color:var(--sub);font-size:14px}
+& .best{background:#114c4c;color:#fff;border-radius:4px;padding:2px 12px;display:inline-flex;gap:6px;align-items:center;font-weight:700;font-size:14px;margin-top:6px}
+& .md{overflow-wrap:anywhere;line-height:2}
+& .md p{margin:10px 0}
+& .md h3{margin:18px 0 6px;font-size:20px;color:var(--gold)}
+& .md ul,& .md ol{margin:10px 0}
+& .md ul li{list-style:disc;margin-left:22px}
+& .md ol li{list-style:decimal;margin-left:26px}
+& .md a{text-decoration:underline}
+& .md code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9em;background:#111;color:#e6dcb0;padding:2px 5px;border-radius:3px}
+& .md pre{background:#111;border:1px solid var(--line);padding:14px;overflow-x:auto;font-size:14px;line-height:1.7;margin:12px 0}
+& .md pre code{padding:0;background:none;color:var(--ink);overflow-wrap:normal}
+& .md blockquote{position:static;box-shadow:none;font-style:normal;margin:12px 0;padding:10px 18px;background:var(--box);border:1px solid var(--line);color:#bcbcbc}
+& .md blockquote::before,& .md blockquote::after{content:none}
+& .md blockquote p{margin:0;font-style:normal}
+& .act{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px;margin-top:4px}
+& .act button{min-width:44px;height:44px;padding:0 10px;border-radius:4px;color:var(--sub);display:inline-flex;align-items:center;justify-content:center;gap:6px}
+& .act button:hover{background:var(--box);color:var(--gold)}
+& .act [aria-pressed=true]{color:var(--gold)}
+& .act [aria-pressed=true] .ic{fill:currentColor}
+& .time{position:sticky;top:40px;height:280px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--sub)}
+& .time button{text-align:left;color:var(--link);min-height:32px}
+& .track{flex:1;border-left:3px solid var(--line);position:relative;cursor:pointer}
+& .track div{position:absolute;left:-3px;border-left:3px solid var(--gold);padding-left:12px;height:48px;line-height:1.7;white-space:nowrap}
+& .foot{border-top:1px solid var(--line);padding:20px 0;display:flex;gap:10px;flex-wrap:wrap}
+& .lock{color:var(--sub);display:flex;gap:8px;align-items:center}
+
+/* ログイン・新規登録 */
+& .auth{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--box);border:3px solid var(--olive);box-shadow:var(--in)}
+& .auth>*{padding:clamp(22px,4vw,36px)}
+& .auth form{display:grid;gap:18px;align-content:start}
+& .auth h1{color:var(--gold)}
+& .auth .alt{background:var(--deep);display:grid;gap:12px;align-content:center}
+& .auth.one{grid-template-columns:minmax(0,1fr);max-width:540px;margin:auto}
+& .auth label b{display:block;margin-bottom:4px}
+& .hint{font-size:14px;color:var(--sub);display:block;margin-top:4px;line-height:1.6}
+& .err{color:var(--err);font-weight:600}
+& .bad{border-color:var(--err)}
+& .pw{position:relative;display:block}
+& .pw button{position:absolute;right:4px;top:0;height:44px;padding:0 10px;color:var(--link);font-size:14px}
+& .pw .in{padding-right:70px}
+& .ck{display:flex;gap:10px;align-items:center;min-height:44px}
+& .ck input{width:20px;height:20px;accent-color:var(--gold);flex:none}
+
+/* プロフィール */
+& .prof{display:flex;gap:20px;align-items:center;background:var(--box);border:3px solid var(--olive);box-shadow:var(--in);padding:24px;margin-bottom:12px}
+& .nums{display:flex;flex-wrap:wrap;gap:8px 32px;margin-bottom:20px;padding:12px 0;border-bottom:1px solid var(--line)}
+& .nums b{font-size:26px;margin-right:6px;color:var(--gold)}
+
+/* 投稿エディタ */
+&.composing{padding-bottom:min(540px,76vh)}
+& #comp{position:fixed;z-index:60;bottom:0;left:50%;transform:translateX(-50%);width:min(1168px,calc(100vw - 32px));height:min(540px,76vh);background:#232323;border:1px solid #575757;border-top:4px solid var(--olive);box-shadow:var(--shadow);display:flex;flex-direction:column;padding:8px 16px 14px;gap:10px}
+& #comp.min{height:auto}
+& #comp.min>:not(.ch){display:none}
+& #comp.min #minB svg{transform:rotate(180deg)}
+& .ch{display:flex;align-items:center}
+& .ch strong{margin-right:auto;color:var(--gold);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+& .cf{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px}
+& .tools{display:flex;overflow-x:auto;background:var(--deep);border:1px solid #6b6b6b;border-bottom:0;border-radius:4px 4px 0 0}
+& .tools button{flex:none;min-width:44px;height:40px;padding:0 10px;font-size:15px}
+& .tools button:hover{color:var(--gold)}
+& .ed{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:0}
+& .ed>div{display:flex;flex-direction:column;min-height:0}
+& #cBody{flex:1;resize:none;border-radius:0 0 4px 4px;line-height:1.8}
+& #prev{display:block;overflow:auto;background:var(--bg);border:1px dashed #575757;padding:2px 14px}
+& .cb{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+& .cb .err{margin-left:auto;font-size:15px}
+& #pvB{display:none}
+& #toast{position:fixed;z-index:1100;left:50%;top:80px;transform:translateX(-50%);background:var(--navy);border:1px solid #575757;color:#f9f9f9;padding:10px 18px;box-shadow:var(--shadow);max-width:calc(100vw - 32px);width:max-content}
+& dialog{margin:auto;border:3px solid var(--olive);padding:24px;background:var(--box);color:var(--ink);max-width:min(420px,calc(100vw - 32px))}
+& dialog::backdrop{background:#000a}
+& dialog div{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+
+@media(max-width:1150px) and (min-width:1025px){& .topic{grid-template-columns:minmax(0,1fr)}& .time{display:none}}
+@media(max-width:768px){
+& .topic{grid-template-columns:minmax(0,1fr)}
+& .time,& .tl thead,& .tl .f,& .tl .v{display:none}
+& .tl td{padding:14px 4px}
+& .tl .n{width:50px;font-size:14px}
+& .mob{display:inline}
+& .auth{grid-template-columns:minmax(0,1fr)}
+& #comp{z-index:1000}
+& #comp:not(.min){width:100vw;height:100dvh}
+& #comp.min{width:100vw}
+& .cf{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+& .cf #cTitle{grid-column:1/-1}
+& .ed{grid-template-columns:minmax(0,1fr)}
+& #comp:not(.pv) #prev,& #comp.pv .ed>div:first-child{display:none}
+& #pvB{display:inline-flex}}
+@media(max-width:480px){& .btn{padding:0 12px}& #acct a[href="#signup"]{display:none}& .post{grid-template-columns:36px minmax(0,1fr);gap:10px}& .hero{padding:16px}}
+}
+
+/* サイドバーに置くカテゴリ欄（既存の .toc-nav と同じ見た目） */
+.forum-nav{background:#232323;border:1px solid #414141;border-radius:3px;font-size:14px;line-height:2;margin:20px 0;padding:16px;position:sticky;top:25px}
+.forum-nav p{border-bottom:1px solid #727272;color:#a0a0a0;font-size:16px;margin:0 0 10px;padding:12px}
+.forum-nav a{display:flex;align-items:center;gap:8px;padding:4px 0;color:#a3a3a3;transition:color .3s}
+.forum-nav a:hover{color:#f9f9f9}.forum-nav a.on{color:#c2b54a;font-weight:700}
+.forum-nav a i{margin-left:auto;font-style:normal}.forum-nav .sq{width:10px;height:10px;flex:none}
+#forum .av img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+#forum .av{overflow:hidden}
+#forum .settings{max-width:660px;margin:auto;overflow-wrap:anywhere}
+#forum .settings form{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:clamp(14px,4vw,28px);background:var(--box);border:1px solid var(--olive);margin:16px 0}
+#forum .settings h1{color:var(--gold);margin:12px 0}
+#forum .settings .in,#forum .settings input[type=file]{display:block;width:100%;margin-top:6px;max-width:100%}
+#forum .settings textarea{resize:vertical;height:auto}
+#forum .settings input[type=color]{width:52px;height:32px;cursor:pointer}
+#forum .settings input[type=checkbox]{appearance:auto;accent-color:var(--gold)}
+#forum .settings .choices{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#forum .settings [aria-pressed=true]{outline:2px solid var(--gold)}
+#forum .settings [data-face]{font-size:20px;min-width:40px}
+#forum .settings small{color:#bbb}
+#forum .settings [role=alert]{color:var(--err)}
+#forum .settings .btn{white-space:normal;overflow-wrap:anywhere}
+#forum .prof p,#forum .hero p,#forum .cats p{white-space:pre-wrap;overflow-wrap:anywhere}
+#forum .audience{color:#d5c584;font-size:14px;line-height:1.5;margin:4px 0 10px}
+#forum #scope{margin:0}
+#forum #publish{appearance:auto;accent-color:var(--gold)}
+#forum .foot{flex-wrap:wrap}
+#forum .pop{max-height:65vh;overflow:auto}
+#forum .topic-heading{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+#forum .topic-heading h1{flex:1 1 12em;overflow-wrap:anywhere;margin-bottom:0}
+#forum .topic-heading .btn{white-space:nowrap;flex:none}
+#forum .act .edit-action{color:var(--gold);border:1px solid var(--line);height:auto;min-height:44px;padding:4px 10px}
+#forum .reply-ref{display:flex;align-items:flex-start;text-align:left;gap:8px;width:100%;padding:9px 12px;margin:8px 0;color:var(--ink);background:var(--deep);border-left:3px solid var(--olive);border-radius:2px;overflow-wrap:anywhere}
+#forum button.reply-ref:hover{background:var(--box);border-left-color:var(--gold)}
+#forum .reply-ref b{font-size:14px;color:var(--gold)}
+#forum .reply-ref small{display:block;font-size:13px;color:var(--sub);line-height:1.5}
+#forum .reply-ref .ic{flex:none;margin-top:4px}
+#forum .thread-ref{font-size:14px;color:var(--sub)}
+#forum .cf.edit-title{grid-template-columns:minmax(0,1fr)}
+#forum .post{scroll-margin-top:24px}
+#forum .reply-highlight{animation:forum-reply-highlight 2s ease-out}
+@keyframes forum-reply-highlight{0%,40%{box-shadow:0 0 0 2px #bca54f;background:#3b3625}100%{box-shadow:none}}
+@media(prefers-reduced-motion:reduce){#forum .reply-highlight{animation:none;outline:1px solid var(--gold)}}

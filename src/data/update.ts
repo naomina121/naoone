@@ -1,5 +1,13 @@
 
 export const siteUpdates = [
+  {
+    date: '2026-12-25',
+    slug: 'site-2026-12-25',
+    title: 'サイトのメニューに「フォーラム」を追加しました',
+    content: 'フォーラムを追加しました',
+    link:'https://naomina121.com/forum',
+    category: 'Technical'
+  },
     {
     date: '2026-12-24',
     slug: 'podcast-2026-12-24',
