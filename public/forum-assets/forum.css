@@ -227,3 +227,8 @@ color:var(--ink);font-size:16px;line-height:1.8;color-scheme:dark;
 #forum .reply-highlight{animation:forum-reply-highlight 2s ease-out}
 @keyframes forum-reply-highlight{0%,40%{box-shadow:0 0 0 2px #bca54f;background:#3b3625}100%{box-shadow:none}}
 @media(prefers-reduced-motion:reduce){#forum .reply-highlight{animation:none;outline:1px solid var(--gold)}}
+
+#article-body {
+  align-self: stretch;
+  height: auto;
+}
