@@ -90,6 +90,15 @@ dialog#lightbox::backdrop {
   margin-bottom: 8px;
 }
 
+.gallery-open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
 .gallery #items {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
