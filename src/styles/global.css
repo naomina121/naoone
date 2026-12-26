@@ -22,6 +22,8 @@ body {
   font-family: "Zen Old Mincho", serif;
   position: relative;
   font-size: 16px;
+      display: flex;
+    flex-direction: column;
 }
 
 main {
@@ -170,6 +172,15 @@ h1 {
 
 h2 {
   @apply text-3xl font-bold border-b-[1px] border-[#3c3c3c] p-6 pl-0 mb-6;
+}
+
+#article-body{
+flex:1;
+}
+
+.container {
+  display: flex;
+  align-items: flex-start; 
 }
 
 #article-body h2 {

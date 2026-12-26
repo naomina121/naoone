@@ -436,6 +436,44 @@ getIsUrlStartsWith("/one/") ? [
     </div>
     <StructuredBreadcrumbs items={breadcrumbItems} />
     <Footer />
+<script>
+
+  import * as tocbot from 'tocbot'
+
+document.addEventListener('DOMContentLoaded', (event) => {
+const h2s = document.querySelectorAll('#article-body h2');
+if (h2s.length === 0) {
+  document.querySelector('.toc-nav').style.display = 'none';
+  return;
+}
+
+const h3s = document.querySelectorAll('#article-body h3');
+
+h2s.forEach((h2, index) => {
+  if (!h2.id) {
+    h2.id = `heading-${index + 1}`;
+  }
+});
+
+h3s.forEach((h3, index) => {
+  if (!h3.id) {
+    h3.id = `subheading-${index + 1}`;
+  }
+});
+
+
+    tocbot.init({
+    tocSelector: '.toc',
+    contentSelector: '#article-body',
+    activeLinkClass: 'is-active',
+    listClass: 'toc-list',
+    linkClass: 'toc-link',
+    headingSelector: 'h2, h3',
+    ignoreSelector: '.js-toc-ignore',
+  });
+});
+</script>
+
 
 {getIsUrlStartsWith("/gallery/") && (<script>
   const filterEl = document.getElementById("filterCategory");
