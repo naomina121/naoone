@@ -21,11 +21,18 @@ const pubDate = "2026-12-27";
         {images.map((image) => (
           <div  data-category={image.category}  class='gallery-item  flex justify-center justify-space-around'>
             <div class='gallery-image'>
-                            <h2>{image.title}</h2>
-            <img src={image.src} alt={image.alt} loading="lazy" class="lazy-fade" width="600" height="600"/>
+            <h2 class="gallery-title">{image.title}</h2>
+            <img src={image.src} alt={image.alt} loading="lazy" class="lightbox-trigger lazy-fade" width="600" height="600"/>
             </div>
           </div>
         ))}
+        <dialog id="lightbox" aria-label="画像拡大表示">
+  <button type="button" class="lightbox-close" aria-label="閉じる">×</button>
+  <figure class="lightbox-figure">
+    <img src="" alt="" class="lightbox-img">
+    <figcaption class="lightbox-caption"></figcaption>
+  </figure>
+</dialog>
       </div>
       </div>
     </div>

@@ -508,6 +508,32 @@ h3s.forEach((h3, index) => {
   { rootMargin: "0px 0px -10% 0px" }
 );
 
+const dialog = document.getElementById('lightbox');
+const dialogImg = dialog.querySelector('.lightbox-img');
+const dialogCaption = dialog.querySelector('.lightbox-caption');
+const closeBtn = dialog.querySelector('.lightbox-close');
+
+document.querySelectorAll('.lightbox-trigger').forEach((img) => {
+  img.addEventListener('click', () => {
+    dialogImg.src = img.dataset.full || img.src;
+    dialogImg.alt = img.alt;
+    dialogCaption.textContent = img.alt;
+    dialog.showModal();
+  });
+});
+
+closeBtn.addEventListener('click', () => dialog.close());
+
+// 背景（::backdrop）クリックで閉じる
+dialog.addEventListener('click', (e) => {
+  if (e.target === dialog) dialog.close();
+});
+
+// 閉じた後に画像をリセット
+dialog.addEventListener('close', () => {
+  dialogImg.src = '';
+});
+
 document.querySelectorAll(".lazy-fade").forEach((img) => observer.observe(img));
 
 </script>)}
