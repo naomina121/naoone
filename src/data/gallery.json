@@ -1,0 +1,464 @@
+[
+  {
+    "src": "/gallery-assets/art-is-an-explosion.webp",
+    "alt": "金色に輝く室内で白いドレスを着た女性と、芸術についての言葉を重ねたポスター。",
+    "title": "時代は変わっても、芸術だ。",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/happiness-to-you.webp",
+    "alt": "ピンク色の背景に白いドレスを着た女性と幸福をテーマにした文字。",
+    "title": "着飾る楽しさ",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/be-worthy-of-him.webp",
+    "alt": "白いニットを着て振り返る女性に、彼に似合う自分でありたいという言葉を添えた作品。",
+    "title": "彼に似合う、私でありたい。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/reversal-and-contradiction.webp",
+    "alt": "白黒に二分された背景と対照的な人物像で、反転と矛盾を表現した作品。",
+    "title": "反転と矛盾",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/soar-high-to-achieve-your-dreams.webp",
+    "alt": "紫色の光が輝く背景で枝に止まる鳥と、夢に向かうメッセージ。",
+    "title": "夢に向かって羽ばたく",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/make-your-own-rules.webp",
+    "alt": "黒い服の男性のモノクロ写真と、自らルールを作りリードすることを促す言葉。",
+    "title": "MAKE YOUR OWN RULES",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/creation-beyond-the-night.webp",
+    "alt": "青紫色の星空と草原を背景にした、創造と夜を超えることについての作品。",
+    "title": "創造・夜を超えて",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/dreaming-is-bliss.webp",
+    "alt": "目を閉じて横たわる女性と、夢の中の安らぎについての言葉。",
+    "title": "夢の中こそ至福の時",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/like-a-dream.webp",
+    "alt": "星空と海に浮かぶ岩を背景に、無から始まることについての言葉を配した作品。",
+    "title": "夢のように。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/put-on-a-normal-face.webp",
+    "alt": "顔を隠すようにうつむく女性の写真に、普通の顔をしてという言葉を重ねた作品。",
+    "title": "普通の顔をして",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/flower-and-butterfly.webp",
+    "alt": "青い水彩風の背景に紫と青の蝶、鮮やかな赤紫色の花を描いた作品。",
+    "title": "花と蝶々",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/reaching-out-my-hand.webp",
+    "alt": "差し伸べられた手のモノクロ写真と、手をつなぐことへの願いを綴った詩。",
+    "title": "伸ばしたその手",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/hungry-in-the-sunlight.webp",
+    "alt": "逆光の中で後ろを向いて座る人物と、空腹をつぶやくユーモラスな文字。",
+    "title": "ああ、お腹空いた。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/inside-my-head.webp",
+    "alt": "両頬に手を添えて目を閉じる女性に、内面についての言葉を重ねた作品。",
+    "title": "私の頭の中",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/words-like-a-starry-sky.webp",
+    "alt": "青い星空と光の軌跡を背景に、言葉を星にたとえた横長の作品。",
+    "title": "言葉は星空のように",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/hello-world.webp",
+    "alt": "夜の森と満月を背景に青いドレスの女性が立つ幻想的なデザイン。",
+    "title": "HELLO WORLD",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/serenity-prayer.webp",
+    "alt": "夕焼け空を背景に立つ女性と、変えられないものを受け入れることについての祈り。",
+    "title": "平安の祈り",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/caring-is-your-strength.webp",
+    "alt": "頬杖をつく女性の写真と、他者を気にかける優しさについての文章。",
+    "title": "放っておけない。それが、君の強さだ。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/amber-memory-vault.webp",
+    "alt": "黄金色に輝く琥珀のクローズアップに、記憶の保管庫という比喩を添えた作品。",
+    "title": "琥珀",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/koroko-silent-microphone.webp",
+    "alt": "黄色いキャラクターのコロコがマイクの前にいるイラスト。",
+    "title": "実は、何も喋ってはいない",
+    "category": "character",
+    "category-jp": "キャラクター"
+  },
+  {
+    "src": "/gallery-assets/koroko-on-a-diet.webp",
+    "alt": "青緑色の丸い物に乗った黄色いキャラクター、コロコのイラスト。",
+    "title": "ダイエット中です。",
+    "category": "character",
+    "category-jp": "キャラクター"
+  },
+  {
+    "src": "/gallery-assets/koroko-eating-something.webp",
+    "alt": "正面を向いたコロコのお腹付近を矢印で示すイラスト。",
+    "title": "たぶたぶ、何か食べたな",
+    "category": "character",
+    "category-jp": "キャラクター"
+  },
+  {
+    "src": "/gallery-assets/koroko-thinking-about-nothing.webp",
+    "alt": "横向きに座る丸い黄色のキャラクター、コロコのイラスト。",
+    "title": "何も考えてはいない",
+    "category": "character",
+    "category-jp": "キャラクター"
+  },
+  {
+    "src": "/gallery-assets/koroko-rolling-around.webp",
+    "alt": "頭を下にして転がるコロコと音符を描いたイラスト。",
+    "title": "ゴロゴロしながら",
+    "category": "character",
+    "category-jp": "キャラクター"
+  },
+  {
+    "src": "/gallery-assets/what-is-love.webp",
+    "alt": "夕日に染まる街並みと歩く人々を背景に、愛とは何かを問う作品。",
+    "title": "What is love?",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/love-becomes-stronger.webp",
+    "alt": "青い空と緑の水辺を描いた絵に、愛や与えることについての言葉を添えた作品。",
+    "title": "愛は強化される",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/love-is-not-so-simple.webp",
+    "alt": "青い光の中でうつむく女性と、愛についての文章を重ねた作品。",
+    "title": "たかが愛、されど愛",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/meeting-your-words-again.webp",
+    "alt": "開いた本のページがハート形を作り、言葉との再会を表現した作品。",
+    "title": "また、あえたね キミのことばに",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/the-madness-called-me.webp",
+    "alt": "窓のそばにいる黒い服の女性に、赤い文字で私という狂気と描いた作品。",
+    "title": "私という狂気",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/i-am-always-here.webp",
+    "alt": "コーヒーカップとドライフラワーのあるテーブルに、存在を伝える言葉を添えた作品。",
+    "title": "私はいつでも、ここにいる。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/mother-and-child.webp",
+    "alt": "女性が笑顔の子供に口づけする写真と、愛情についての言葉。",
+    "title": "母と子",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/world-of-emptiness.webp",
+    "alt": "暗い通路と鮮やかな緑、赤の光を用いて虚無の世界を表現したデザイン。",
+    "title": "虚無の世界",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/protecting-nature-and-earth.webp",
+    "alt": "宇宙から見た地球と星空を背景に、限りある地球の資源について考える作品。",
+    "title": "自然を守る",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/social-media-addiction.webp",
+    "alt": "移動中にスマートフォンを操作する人物の写真と、SNS利用について問いかける文字。",
+    "title": "SNS中毒",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/because-i-am-serious-i-doubt.webp",
+    "alt": "暗い背景に浮かび上がる男性の横顔と、真剣に疑うことについての言葉。",
+    "title": "本気だからこそ、俺は疑う。",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/a-gentleman-before-her.webp",
+    "alt": "赤い月の前で抱き合う男女のシルエットと、秘密めいた恋愛の言葉。",
+    "title": "今日も彼女の前では、紳士を装い。",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/night-of-silence.webp",
+    "alt": "赤い背景に女性、少女、顔を覆った男性を配置した物語風ポスター。",
+    "title": "沈黙の夜",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/a-single-rose.webp",
+    "alt": "淡い薔薇の花で縁取った白い紙面に、一輪の薔薇という題の詩。",
+    "title": "一輪の薔薇",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/mirror-labyrinth.webp",
+    "alt": "複数の人物と鏡のように割れた画面を組み合わせた幻想的なデザイン。",
+    "title": "鏡の迷宮",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/thanks-for-the-resilient-me.webp",
+    "alt": "青緑色の光の中でうつむく人物と、過去の自分への感謝を伝える言葉。",
+    "title": "Thanks!",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/good-night-soup.webp",
+    "alt": "黄色いスープの写真と、おやすみスープという遊び心のある商品風デザイン。",
+    "title": "おやすみスープ",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/snow-woman-hidden-truth.webp",
+    "alt": "雪の舞う青い夜に水色の着物を着た女性と、隠された真実についての言葉。",
+    "title": "お雪",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/summer-breeze-in-yukata.webp",
+    "alt": "浴衣姿の女性が団扇を持ち、木の葉の下で空を仰ぐイラスト。",
+    "title": "夏の風",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/atonement-and-compassion.webp",
+    "alt": "開いた本の白いページに、失われた関係と償い、他者への慈しみについて綴った文章。",
+    "title": "償いと慈しみ",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/broken-anxiety.webp",
+    "alt": "破れた紙のような枠の中に女性の姿と赤いBROKENの文字を配した作品。",
+    "title": "BROKEN",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/who-are-you.webp",
+    "alt": "人物の顔の一部と、私を知るあなたは誰かという問いを組み合わせた作品。",
+    "title": "WHO ARE YOU, THE ONE WHO KNOWS ME?",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/unspoken-true-feelings.webp",
+    "alt": "青い花々と椅子のそばに立つ白い服の女性、本音を言えない心を表した文字。",
+    "title": "とじこめられた、本音はいえない。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/girl-among-blue-fish.webp",
+    "alt": "制服姿の人物の後ろ姿に、青い水中を泳ぐ魚の群れを重ねた幻想的な作品。",
+    "title": "青い魚たち",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/yabaizo.webp",
+    "alt": "淡い青灰色の背景に白い服で膝を抱える人物とYABAIZOの文字。",
+    "title": "YABAIZO",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/strength-and-gentleness.webp",
+    "alt": "男性の顔を白黒で描き、強さと優しさについての英文を添えた作品。",
+    "title": "強さと優しさ",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/woman-over-forty.webp",
+    "alt": "女性の顔を白黒で描き、40歳を超えた女性についての英文を添えた作品。",
+    "title": "40歳を超えて",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/rabbit-and-the-need-to-escape.webp",
+    "alt": "開いた本にウサギと白い花の絵、逃げることについての短い対話を載せた作品。",
+    "title": "逃げ足の速いウサギ",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/the-fate-of-intellect.webp",
+    "alt": "眼鏡をかけた年配の男性の横顔と、知性についての文章を組み合わせた作品。",
+    "title": "知性の宿命",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/forgiveness-has-limits.webp",
+    "alt": "開いた本に蝶と花々の細密画を描き、許しと我慢の限度についての言葉を添えた作品。",
+    "title": "我慢の限度",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/tears-of-an-honest-heart.webp",
+    "alt": "夕暮れの女性の顔と透明な顔の造形を重ね、隠しきれない涙について綴った作品。",
+    "title": "君の胸に隠した涙は",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/awareness-of-being-a-perpetrator.webp",
+    "alt": "青く暗い風景に木のシルエットを重ね、加害者としての自覚について綴った作品。",
+    "title": "加害者としての自覚",
+    "category": "society-thought",
+    "category-jp": "社会・思想"
+  },
+  {
+    "src": "/gallery-assets/its-okay-now.webp",
+    "alt": "頭に手を当てる人物のモノクロ写真に、痛みを受け止める言葉を重ねた作品。",
+    "title": "もう、だいじょうぶ",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/forgetting-you-for-your-sake.webp",
+    "alt": "温かな照明の中でグラスを持つ手に、相手を忘れるという言葉を添えた作品。",
+    "title": "きみのために、きみを忘れることにした。",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/be-true-to-your-feelings.webp",
+    "alt": "水滴のついた青い背景に、思いに忠実にという文字を配した作品。",
+    "title": "思いに忠実に",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/shape-of-love.webp",
+    "alt": "室内で笑う女性と屋外に立つ男性を上下に配置した恋愛をテーマにした作品。",
+    "title": "SHAPE OF LOVE",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/longing-to-see-you.webp",
+    "alt": "黄金色の花に囲まれ寄り添う男女に、ただ逢いたいという言葉を添えた作品。",
+    "title": "逢いたい",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/i-will-protect-you.webp",
+    "alt": "光の差す森で額を寄せ合う男女と、守ることを誓うドイツ語の文字。",
+    "title": "あなたを守る",
+    "category": "story-fiction",
+    "category-jp": "物語・創作"
+  },
+  {
+    "src": "/gallery-assets/shattered-glass-portrait.webp",
+    "alt": "モノクロの女性の肖像に、拳と割れたガラス、白い文字を重ねた作品。",
+    "title": "砕けたガラス",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/happiness-starting-anew.webp",
+    "alt": "飲み物を手にして笑う二人の女性と、新たな自分になることについての文字。",
+    "title": "生まれ変わろう",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  },
+  {
+    "src": "/gallery-assets/toto-99.webp",
+    "alt": "toto99の音楽モチーフのデザイン。",
+    "title": "TOTO 99",
+    "category": "graphic",
+    "category-jp": "グラフィック"
+  },
+  {
+    "src": "/gallery-assets/as-long-as-you-are-alive.webp",
+    "alt": "水辺の崖に座りうつむく男性と、生きていることを大切にする言葉。",
+    "title": "君が生きているなら、それだけでいい",
+    "category": "poetry-words",
+    "category-jp": "詩・ことば"
+  }
+]

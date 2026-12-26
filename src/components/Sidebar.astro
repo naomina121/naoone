@@ -5,6 +5,7 @@ const isAbout = Astro.url.pathname.startsWith("/profile/about");
 const isAboutIndex = Astro.url.pathname === "/about/";
 const isAboutPage = Astro.url.pathname.startsWith("/about/");
 const currentPath = Astro.url.pathname;
+const isForum = Astro.url.pathname.startsWith("/forum/");
 const isNobodyPerfect = Astro.url.pathname.startsWith("/profile/nobody-perfect");
 const isNaoAnalysis = Astro.url.pathname.startsWith("/profile/nao-analysis");
 import Toc from '@components/Toc.astro';
@@ -28,6 +29,7 @@ import Toc from '@components/Toc.astro';
         </li>
                 <li><a href="/blog/">ブログ</a></li>
         <li><a href="/podcast/">ポッドキャスト</a></li>
+        <li><a href="/gallery/">ギャラリー</a></li>
         <li><a href="/forum/">フォーラム</a></li>
         <li><a href="/materials/materials-entrance/">資料室</a></li>
         <li><a href="/links/">リンク集</a></li>
@@ -35,5 +37,8 @@ import Toc from '@components/Toc.astro';
 </nav>
 {!isIndex && (
   <Toc />
+)}
+{isForum && (
+  <nav class="forum-nav" aria-label="フォーラムのカテゴリ"><p>フォーラム</p><div id="side"></div></nav>
 )}
 </aside>

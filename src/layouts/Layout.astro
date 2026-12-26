@@ -436,6 +436,43 @@ getIsUrlStartsWith("/one/") ? [
     </div>
     <StructuredBreadcrumbs items={breadcrumbItems} />
     <Footer />
+
+{getIsUrlStartsWith("/gallery/") && (<script>
+  const filterEl = document.getElementById("filterCategory");
+  const items = document.querySelectorAll("#items .gallery-item");
+
+  filterEl.addEventListener("change", () => {
+    const value = filterEl.value;
+    items.forEach((li) => {
+      const match = value === "all" || li.dataset.category === value;
+      li.hidden = !match;
+    });
+  });
+  const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const img = entry.target;
+
+      const reveal = () => {
+        img.classList.add("is-visible");
+        observer.unobserve(img);
+      };
+
+      if (img.complete) {
+        reveal();
+      } else {
+        img.addEventListener("load", reveal, { once: true });
+        img.addEventListener("error", reveal, { once: true });
+      }
+    });
+  },
+  { rootMargin: "0px 0px -10% 0px" }
+);
+
+document.querySelectorAll(".lazy-fade").forEach((img) => observer.observe(img));
+
+</script>)}
 {getIsUrlStartsWith("/materials/") && (<script is:inline>
 document.getElementById('consent-check').addEventListener('change', function() {
   document.getElementById('show-content').disabled = !this.checked;

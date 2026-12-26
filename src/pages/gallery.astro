@@ -1,0 +1,33 @@
+---
+const pageTitle = "ギャラリー";
+import PageLayout from '../layouts/PageLayout.astro';
+import images from '../data/gallery.json';
+const description = "NAOMINA121のギャラリーです。";
+const pubDate = "2026-12-27";
+---
+
+<PageLayout pageTitle={pageTitle} description={description} pubDate={pubDate}>
+    <div class='mb-6 text-center'>
+    <div class='card border p-8 bg-[#292929] max-w-4xl mx-auto'>
+      <div class='gallery'>
+        <div class='gallery-select'><select id="filterCategory" class='border p-2'>
+          <option value='all'>すべて</option>
+          {Array.from(new Set(images.map((image) => image.category))).map((category) => (
+            <option value={category} >{images.find((image) => image.category === category)['category-jp']}</option>
+          ))}
+
+        </select></div>
+        <div id="items">
+        {images.map((image) => (
+          <div  data-category={image.category}  class='gallery-item  flex justify-center justify-space-around'>
+            <div class='gallery-image'>
+                            <h2>{image.title}</h2>
+            <img src={image.src} alt={image.alt} loading="lazy" class="lazy-fade" width="600" height="600"/>
+            </div>
+          </div>
+        ))}
+      </div>
+      </div>
+    </div>
+  </div>
+</PageLayout>

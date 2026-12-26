@@ -1,6 +1,14 @@
 
 export const siteUpdates = [
   {
+    date: '2026-12-27',
+    slug: 'gallery-2026-12-27',
+    title: 'メニューにギャラリーを追加しました。',
+    content: 'ギャラリーの画像は元々、Tumblrにて公開していましたが、一部のブラウザでは表示されない不具合があったため、ギャラリーを追加しました。',
+    link:'https://naomina121.com/gallery',
+    category: 'Technical'
+  },
+  {
     date: '2026-12-26',
     slug: 'privacy-policy-2026-12-26',
     title: 'プライバシーポリシーの改定をいたしました',
