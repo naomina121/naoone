@@ -3,7 +3,7 @@ export const siteUpdates = [
     {
     date: '2026-12-27',
     slug: 'article-2026-12-27',
-    title: '新記事「【悲報】セロトニン「ちょっと冬だから、休むわ」を公開しました',
+    title: '新記事「【悲報】セロトニン「ちょっと冬だから、休むわ」」を公開しました',
     content: '冬の気分の落ち込みについて語っています。',
     link:'https://naomina121.com/blog/mental-health-ep1',
     category: 'Article'
