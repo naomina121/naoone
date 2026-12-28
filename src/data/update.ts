@@ -1,6 +1,14 @@
 
 export const siteUpdates = [
     {
+    date: '2026-12-28',
+    slug: 'article-2026-12-28',
+    title: '新記事「短編小説「誰かのために作られた世界は、誰かのために失われる。」」を公開しました',
+    content: 'ディストピア小説を書きました',
+    link:'https://naomina121.com/blog/creation-ep1',
+    category: 'Article'
+  },
+    {
     date: '2026-12-27',
     slug: 'article-2026-12-27',
     title: '新記事「【悲報】セロトニン「ちょっと冬だから、休むわ」」を公開しました',
