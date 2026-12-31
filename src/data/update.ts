@@ -1,6 +1,14 @@
 
 export const siteUpdates = [
     {
+    date: '2026-12-31',
+    slug: 'article-2026-12-31',
+    title: '新記事「素人の私がキャッチコピーを作ってみた」を公開しました',
+    content: '素人が思いついたキャッチコピーをまとめました。',
+    link:'https://naomina121.com/blog/creation-ep2',
+    category: 'Article'
+  },
+  {
     date: '2026-12-28',
     slug: 'article-2026-12-28',
     title: '新記事「短編小説「誰かのために作られた世界は、誰かのために失われる。」」を公開しました',
