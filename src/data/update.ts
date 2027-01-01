@@ -4,7 +4,7 @@ export const siteUpdates = [
     date: '2027-01-01',
     slug: 'article-2027-01-01',
     title: '新記事「【日本語訳付】素人が英語の作詞でありそうでなさそうなラインを狙って架空の歌詞を書いてみた」を公開しました',
-    content: '素人が思いついたキャッチコピーをまとめました。',
+    content: '素人が作詞しました',
     link:'https://naomina121.com/blog/creation-ep3',
     category: 'Article'
   },
