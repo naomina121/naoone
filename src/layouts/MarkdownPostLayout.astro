@@ -45,7 +45,7 @@ const url = new URL(Astro.url.pathname, siteUrl);
     </div>
     <slot />
     {frontmatter.referrals && <References references={frontmatter.referrals} />}
-    {!getIsUrlStartsWith("/materials/") &&  !getIsUrlStartsWith("/secret/")  && (
+    {!getIsUrlStartsWith("/materials/") &&  !getIsUrlStartsWith("/podcast/") &&  !getIsUrlStartsWith("/secret/")  && (
     <Sns frontmatter={frontmatter} url={url} />
     )}
 </Layout>
