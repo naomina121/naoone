@@ -113,10 +113,10 @@ const pageSchema = !getIsUrl("/podcast/") && getIsUrlStartsWith("/podcast/") ?
     "inLanguage": "ja-JP",
     "image": ogpImageURL.toString(),
     "url": canonicalURL.toString(),
-    "datePublished": new Date(frontmatter.pubDate)+"T00:00:00+09:00",
+    "datePublished": new Date(`${frontmatter.pubDate}`.slice(0,10))+"T00:00:00+09:00",
     "dateModified": frontmatter.modDate
-    ? new Date(frontmatter.modDate)+"T00:00:00+09:00"
-    : new Date(frontmatter.pubDate)+"T00:00:00+09:00",
+    ? new Date(`${frontmatter.modDate}`.slice(0,10))+"T00:00:00+09:00"
+    : new Date(`${frontmatter.pubDate}`.slice(0,10))+"T00:00:00+09:00",
     "timeRequired": frontmatter.duration,
     "episodeNumber": frontmatter.episodeNumber,
     "partOfSeries": {
@@ -192,7 +192,7 @@ const pageSchema = !getIsUrl("/podcast/") && getIsUrlStartsWith("/podcast/") ?
       "name": chapter.title,
       "startOffset": startSeconds,
       "endOffset": endSeconds,
-      "url": `https://www.youtube.com/watch?v=${frontmatter.media.youtubeId}&t=${startSeconds}s`
+      "url": `https://naomina121.com/podcast/ep${frontmatter.media.episode}?t=${startSeconds}`
       };
     }),
     },
@@ -568,36 +568,41 @@ firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 // ============================================
 // API準備完了時の処理
 // ============================================
+// URLの ?t= から開始秒数を取得（なければ0）
+function getStartTime() {
+  const t = new URLSearchParams(window.location.search).get("t");
+  const seconds = parseInt(t, 10);
+  return Number.isFinite(seconds) && seconds > 0 ? seconds : 0;
+}
+
 function onYouTubeIframeAPIReady() {
-  // YouTubeの動画IDを取得
-  const videoId = document.getElementById("player").getAttribute("data-id");
+  const playerEl = document.getElementById("player");
+  if (!playerEl) return;
 
-  if (!videoId) {
-    return;
-  }
-  // frontmatterElが存在するか確認
-  const ytVideo = document.getElementById("player");
-  if (!ytVideo) {
-    return;
-  }
+  const videoId = playerEl.getAttribute("data-id");
+  if (!videoId) return;
 
-  console.log(`Initializing player for video ID: ${videoId}`); // ログ追加
+  const startTime = getStartTime();
+  const playerVars = {};
+
+  if (startTime > 0) {
+    playerVars.start = startTime;
+    playerVars.autoplay = 1; // 自動再生が不要ならこの行を削除
+  }
 
   try {
     player = new YT.Player("player", {
       height: "360",
       width: "640",
       videoId: videoId,
+      playerVars: playerVars,
       events: {
-        // 'onReady'イベントハンドラを追加
         onReady: onPlayerReady,
-        // 状態変更イベントを追加
         onStateChange: onPlayerStateChange,
       },
     });
-    console.log("YT.Player object created."); // ログ追加
   } catch (error) {
-    console.error("Error creating YT.Player:", error); // エラーハンドリング
+    console.error("Error creating YT.Player:", error);
   }
 }
 
@@ -1002,6 +1007,7 @@ style.textContent = `
   }
 `;
 document.head.appendChild(style);
+
 </script>
 }
 </body>
