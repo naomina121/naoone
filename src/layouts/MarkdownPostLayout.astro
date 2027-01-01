@@ -35,6 +35,7 @@ const url = new URL(Astro.url.pathname, siteUrl);
 </ul>
     <p class="mt-0 mb-6 text-right text-sm">📖著者: {frontmatter.author}</p>
     {frontmatter.image ? <img src={frontmatter.image.url} class="w-full max-w-[860px] max-h-[600px] object-cover mb-5" alt={frontmatter.image.alt} /> : null}
+        {!getIsUrlStartsWith("/podcast/") && (
     <div class="timeCount my-6">
     <span class="timeCountTitle">
     📖 読了時間目安：
@@ -43,9 +44,10 @@ const url = new URL(Astro.url.pathname, siteUrl);
         この記事は読むのに約 <span class="bold">{frontmatter.minutesRead}</span> かかります。
     </span>
     </div>
+        )}
     <slot />
     {frontmatter.referrals && <References references={frontmatter.referrals} />}
-    {!getIsUrlStartsWith("/materials/") &&  !getIsUrlStartsWith("/podcast/") &&  !getIsUrlStartsWith("/secret/")  && (
+    {!getIsUrlStartsWith("/materials/") &&  !getIsUrlStartsWith("/secret/")  && (
     <Sns frontmatter={frontmatter} url={url} />
     )}
 </Layout>
