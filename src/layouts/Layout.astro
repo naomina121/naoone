@@ -192,7 +192,7 @@ const pageSchema = !getIsUrl("/podcast/") && getIsUrlStartsWith("/podcast/") ?
       "name": chapter.title,
       "startOffset": startSeconds,
       "endOffset": endSeconds,
-      "url": `https://naomina121.com/podcast/ep${frontmatter.media.episode}?t=${startSeconds}`
+      "url": `https://naomina121.com/podcast/ep${frontmatter.episodeNumber}?t=${startSeconds}`
       };
     }),
     },
