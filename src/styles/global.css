@@ -1263,7 +1263,7 @@ p {
     color: #282828;
     font-weight: 700;
     margin: 20px 0;
-    box-shadow: 0 0 7px 2px #605b47 inset;
+    /* box-shadow: 0 0 7px 2px #605b47 inset; */
   }
 
   .sp-menu > li:nth-child(2) > a {
