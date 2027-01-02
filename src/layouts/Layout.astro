@@ -326,7 +326,14 @@ const breadcrumbItems = isHome
   : getIsUrl("/blog/")?[
       { name: 'ホーム', item: siteUrl + '/' },
       { name: 'ブログ', item: siteUrl + '/blog/' }
-]:getIsUrl("/podcast/")?[
+]
+  : getIsUrlStartsWith("/blog/")?[
+      { name: 'ホーム', item: siteUrl + '/' },
+      { name: 'ブログ', item: siteUrl + '/blog/' },
+      { name: postTitle, item: canonicalURL.toString() }
+]
+
+:getIsUrl("/podcast/")?[
       { name: 'ホーム', item: siteUrl + '/' },
       { name: 'ポッドキャスト', item: siteUrl + '/podcast/' }
 ]
