@@ -1,5 +1,13 @@
 
 export const siteUpdates = [
+  {
+    date: '2027-01-02',
+    slug: 'privacy-policy-2027-01-02',
+    title: 'プライバシーポリシーの改定をいたしました',
+    content: 'AI学習等の取り扱いについてプライバシーポリシーに追記しました',
+    link:'https://naomina121.com/privacy',
+    category: 'Policy'
+  },
       {
     date: '2027-01-02',
     slug: 'article-2027-01-02',
