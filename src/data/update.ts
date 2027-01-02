@@ -1,6 +1,14 @@
 
 export const siteUpdates = [
       {
+    date: '2027-01-02',
+    slug: 'article-2027-01-02',
+    title: '新記事「言葉は紡ぐ、故に、紡がれる」を公開しました',
+    content: '思考のメモです。',
+    link:'https://naomina121.com/blog/creation-ep4',
+    category: 'Article'
+  },
+      {
     date: '2027-01-01',
     slug: 'article-2027-01-01',
     title: '新記事「【日本語訳付】素人が英語の作詞でありそうでなさそうなラインを狙って架空の歌詞を書いてみた」を公開しました',
