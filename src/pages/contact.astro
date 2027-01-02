@@ -10,12 +10,10 @@ const description = "NAOMINA121へのお問い合わせはこちらのフォー�
     <div class='card border p-8 bg-[#292929] max-w-4xl mx-auto'>
       <form
         class='contact-form'
-<div class='mb-6 text-center'>
-    <h1 class='text-3xl md:text-4xl fo
         action='https://ssgform.com/s/q0qbVKE3AxfG'
         method='POST'
-        id='contactForm'
-      >
+        id='contactForm'>
+
         <!-- お名前 -->
         <div>
           <label for='name'>
@@ -28,6 +26,7 @@ const description = "NAOMINA121へのお問い合わせはこちらのフォー�
             name='name'
             required
             placeholder='山田 太郎'
+             class="my-2 text-[20px] text-black"
           />
         </div>
 
@@ -43,6 +42,7 @@ const description = "NAOMINA121へのお問い合わせはこちらのフォー�
             name='email'
             required
             placeholder='example@email.com'
+            class="my-2 text-[20px] text-black"
           />
         </div>
 
@@ -58,6 +58,7 @@ const description = "NAOMINA121へのお問い合わせはこちらのフォー�
             id='category'
             name='category'
             required
+            class="my-2 text-[20px] text-black"
           >
             <option value=''>選択してください</option>
             <option value='billing'>記事やコンテンツに関するお問い合わせ</option>
@@ -80,6 +81,7 @@ const description = "NAOMINA121へのお問い合わせはこちらのフォー�
             required
 
             placeholder='お問い合わせの件名を入力してください'
+            class="my-2 text-[20px] text-black"
           />
         </div>
 
@@ -94,7 +96,7 @@ const description = "NAOMINA121へのお問い合わせはこちらのフォー�
             name='message'
             rows='6'
             required
-            class=' resize-none'
+            class="my-2 resize-none"
             placeholder='お問い合わせ内容を詳しくご記入ください'
           ></textarea>
         </div>
