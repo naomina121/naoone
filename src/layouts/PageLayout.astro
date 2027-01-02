@@ -13,7 +13,7 @@ const { pageTitle, image, pubDate, modDate } = Astro.props;
 ---
 <Layout {...Astro.props}>
 {getIsUrl("/") &&
-<h1>NAO&ONE</h1>}
+<h1 class="site-title">NAO&ONE</h1>}
       {!getIsUrl("/") && !getIsUrl("/contact/") && <h1>{pageTitle}</h1>}
       {!getIsUrl("/") &&
     <ul class="tags mb-0 flex flex-wrap gap-2 my-0 w-full justify-end">

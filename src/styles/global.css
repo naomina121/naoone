@@ -179,6 +179,12 @@ aside {
   border-radius: 6px;
 }
 
+h1.site-title {
+  font-size: 36px;
+  font-weight: 900;
+  padding-top:  0;
+}
+
 .site-name {
   display: inline-block;
   font-size: 30px;
